@@ -2,4 +2,10 @@
 
 Name: Pirlea(Croitoru) Stefania-Daniela
 
-University Politehnica of Bucharest, Faculty of Engineering in Foreign Languages. Lab assignments for the Bioinformatics course, one folder per lab, professor Paul Gagniuc.
+Course: Bioinformatics
+
+Professor Name: Gagniuc Paul
+
+Faculty: Faculty of Engineering in Foreign Languages
+
+University: National University of Science and Technology Politehnica Bucharest
